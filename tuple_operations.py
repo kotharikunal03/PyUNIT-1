@@ -1,0 +1,5 @@
+t1 = (1, 2, 3)
+t2 = (4, 5)
+nested = (t1, t2)
+print(t1 * 2)
+print(t1 + t2)
